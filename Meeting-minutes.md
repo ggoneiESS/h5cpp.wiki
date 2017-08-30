@@ -1,5 +1,7 @@
 ### 2017.08.28
-Decide to keep track of decisions here on github's wiki.
+Attendees: Eugen, Martin, Jonas
+
+Decided to keep track of decisions here on github's wiki.
 
 Eugen is nearly done with utilities classes (types, property lists). Should be done later this week. Martin volunteers to help by reviewing and making comments using github's issues tracker.
 
