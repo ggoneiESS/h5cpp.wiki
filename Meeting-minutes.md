@@ -1,5 +1,5 @@
 ### 2017.08.28
-Attendees: Eugen, Martin, Jonas
+Attendees: Eugen, Jonas, Martin
 
 Decided to keep track of decisions here on github's wiki.
 
