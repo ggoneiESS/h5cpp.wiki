@@ -1,3 +1,14 @@
+### 2017.09.07
+Attendees: Eugen, Jonas, Martin
+
+Discussed reading/writing interface. Thinnest layer is to for Datasets to have functions that accept data by reference along with Dataspace objects. A good option is to have a Selection class that can be easily constructed (with initialization lists) and allows us to hide the Dataspace objects completely. Another option is to use functors on Datasets that temporarily apply selections and then have assignment operators accept the writing of data, however this makes for an asymmetric interface, e.g. can't do reading as easily.
+
+Decision: implement thinnest layers first. Experiment and see what needs may arise for other interfaces.
+
+Decision: create wiki page and have everyone provide some samples of how they would imagine a good interface.
+
+
+
 ### 2017.08.28
 Attendees: Eugen, Jonas, Martin
 
