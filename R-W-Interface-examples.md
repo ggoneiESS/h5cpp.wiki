@@ -1,1 +1,0 @@
-###Some examples of desirable R/W interfaces
