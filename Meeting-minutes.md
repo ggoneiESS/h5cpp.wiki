@@ -1,8 +1,13 @@
 ### 2017.10.19
-
 Agenda:
+
 naming convention for setters/getters?
+
 relative paths to allow ".."?
+
+Documentation: doxygen or sphinx only?
+
+More sugar?
 
 
 ### 2017.09.07
