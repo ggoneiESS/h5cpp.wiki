@@ -5,8 +5,6 @@ naming convention for setters/getters?
 
 relative paths to allow ".."?
 
-Documentation: doxygen or sphinx only?
-
 More sugar?
 
 
