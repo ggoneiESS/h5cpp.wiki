@@ -8,7 +8,8 @@ relative paths to allow ".."?
 Maybe we should have something like this 
 
 ```{cpp}
-node::Node get_node(const node:Node &base,const Paths &path, std::string separator = "..");
+node::Node get_node(const node:Node &base,const Paths &path,
+                    std::string separator = "..");
 
 node::Dataset base = ....'
 node::Group base = root.create_group("../../../data");
