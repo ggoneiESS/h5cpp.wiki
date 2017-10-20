@@ -5,6 +5,15 @@ naming convention for setters/getters?
 
 relative paths to allow ".."?
 
+Maybe we should have something like this 
+
+```{cpp}
+node::Node get_node(const node:Node &base,const Paths &path);
+
+node::Node n = get_node("data","../../sample");
+```
+
+
 More sugar?
 
 
