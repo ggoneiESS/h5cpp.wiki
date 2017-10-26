@@ -19,6 +19,14 @@ Furthermore you need the following libraries installed (and their dependencies)
 * [Boost](http://www.boost.org/) libraries 
 * [GoogleTest](https://github.com/google/googletest) to build the unit tests
 
+## Some comments on conan
+
+We use the community remote repository for a reasonable conan package. Thus one has to add 
+
+```{bash}
+conan remote add conan-community https://api.bintray.com/conan/conan-community/conan
+```
+
 ## Windows
 
 On Windows Conan is most probably the best choice to satisfy library dependencies. So you 
