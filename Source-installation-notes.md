@@ -38,7 +38,7 @@ definitely should think about using it.
  
 
 ## Notes on installing `googletest`
-It is highly advised that `googletest` be built with the same compiler as the software that is to be tested. Therefore, the standard packages do not come with precompiled libraries. One option is to compile and install `googletest` from source. Otherwise, h5cpp may attempt to build gtest itself, but this is only configured for a few distributions of Debian:
+It is highly advised that `googletest` be built with the same compiler as the software that is to be tested. Therefore, the standard packages do not come with precompiled libraries. One option is to compile `googletest` from source and install it to the system. CMake will then automatically find it when building h5cpp. Otherwise, h5cpp may attempt to build gtest itself, but this is only configured for a few distributions of Debian:
 
 ### Debian 8 (Jessie)
 
