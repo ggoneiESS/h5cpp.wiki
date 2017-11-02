@@ -1,1 +1,5 @@
-Welcome to the h5cpp wiki!
+Generated documentation here:
+https://ess-dmsc.github.io/h5cpp/
+
+Jenkins server here:
+https://jenkins.esss.dk/dm/job/ess-dmsc/job/h5cpp/
