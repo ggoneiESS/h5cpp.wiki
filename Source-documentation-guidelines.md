@@ -3,4 +3,4 @@ As per [Strunck & White](https://en.wikipedia.org/wiki/The_Elements_of_Style), a
 Phrases to avoid:
 * "a function for ..." when describing a function. We can already see that it is a function.
 * "a reference to ..." when describing a parameter. It probably has an **&** in there, so we know it's a reference.
-* "for obvious reasons" or anything else about "obvious" for that matter. If something is truly obvious, there is no need to mention it at all. If something is less than obvious, claiming that it is will likely just infuriate the reader.
+* "for obvious reasons" or anything else with "obvious" for that matter. If something is truly obvious, there is no need to mention it at all. If something is less than obvious, claiming that it is will likely just infuriate the reader.
