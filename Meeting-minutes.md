@@ -1,3 +1,14 @@
+### 2018.01.24
+Agenda:
+* Functions that modify groups take them as const& arguments? Semantic nonsense.
+* Increase coverage as much as possible whenever you touch upon some subset of code.
+* Guidelines for documentation: be clear and concise, minimize required reading for user.
+* Order of arguments for free node functions should be partly reversed?
+* Enable create intermediate?
+* flag magic for property lists?
+* Default global policies?
+* Criteria for major release?
+
 ### 2017.10.19
 Agenda:
 
