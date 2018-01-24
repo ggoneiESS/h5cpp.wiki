@@ -1,5 +1,6 @@
 ### 2018.01.24
 Agenda:
+* Unilateral merge branches still around. Delete after reviewing
 * Functions that modify groups take them as const& arguments? Semantic nonsense.
 * Increase coverage as much as possible whenever you touch upon some subset of code.
 * Guidelines for documentation: be clear and concise, minimize required reading for user.
