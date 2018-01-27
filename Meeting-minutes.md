@@ -7,8 +7,9 @@ Agenda:
 * Order of arguments for free node functions should be partly reversed?
 * Enable create intermediate?
 * flag magic for property lists?
-* Default global policies?
+* Default global policies? For example, if I want UTF8 everywhere, must I clutter my code with temporary property lists where otherwise one-liners would rule?
 * Criteria for major release?
+* String I/O still needs improvements
 
 ### 2017.10.19
 Agenda:
