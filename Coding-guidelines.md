@@ -1,4 +1,5 @@
 ### Exceptions
+When throwing exceptions please provide some information about the context, preferably print some parameter values to the `what` string using `std::stringstream`.
 When throwing exceptions from within the library, make sure to throw the correct one:
 1) If some operation is peformed only with C API directly, upon returned error throw nested with the extracted HDF5 error stack, e.g.:
 ``error::Singleton::instance().throw_with_stack("Context for H5 call");``
@@ -6,7 +7,6 @@ When throwing exceptions from within the library, make sure to throw the correct
 ``std::throw_with_nested(std::runtime_error("Context for calling other functions"));``
 3) If neither of these is true, i.e. first instance of possible error and without HDF API access, then throw a simple exception, e.g.:
 ``throw std::runtime_error("Some message of what happened");``
-If possible, please print some parameter values. Use `std::stringstream`.
 
 ### Code documentation
 As per [Strunck & White](https://en.wikipedia.org/wiki/The_Elements_of_Style), and many other sources of good advice on style, things should be concise. For doxy, I would suggest the following:
