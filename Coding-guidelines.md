@@ -5,7 +5,8 @@ When throwing exceptions from within the library, make sure to throw the correct
 2) If any called function can throw, have a catch clause and then rethrow with nested, e.g.:
 ``std::throw_with_nested(std::runtime_error("Context for calling other functions"));``
 3) If neither of these is true, i.e. first instance of possible error and without HDF API access, then throw a simple exception, e.g.:
-``throw std::runtime_error("Some message of what happened");
+``throw std::runtime_error("Some message of what happened");``
+If possible, please print some parameter values. Use `std::stringstream`.
 
 ### Code documentation
 As per [Strunck & White](https://en.wikipedia.org/wiki/The_Elements_of_Style), and many other sources of good advice on style, things should be concise. For doxy, I would suggest the following:
